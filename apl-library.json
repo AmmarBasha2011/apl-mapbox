@@ -1,0 +1,20 @@
+{
+  "name": "mapbox",
+  "package": "mapbox",
+  "version": "1.0.0",
+  "title": "مكتبة mapbox للغة APL",
+  "description": "مكتبة mapbox للغة APL. كلمات عربية للغة APL تلف حزمة mapbox.",
+  "entry": "mapbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mapbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mapbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mapbox"
+}
