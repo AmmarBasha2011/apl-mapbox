@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة mapbox للغة APL
 
 مكتبة mapbox للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mapbox`.
